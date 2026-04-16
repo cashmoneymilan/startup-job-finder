@@ -80,6 +80,47 @@ def init_db():
     con.close()
 
 
+STALE_PATTERNS = [
+    "no longer accepting",
+    "deadline has passed",
+    "application deadline was",
+    "applications closed",
+    "position has been filled",
+    "role is no longer",
+    "no longer available",
+    "posting has expired",
+    "this job has expired",
+    "no longer open",
+    "this position is closed",
+    "this role is closed",
+]
+
+
+def is_stale_summary(summary):
+    if not summary:
+        return False
+    s = summary.lower()
+    return any(p in s for p in STALE_PATTERNS)
+
+
+def cleanup_stale_jobs():
+    """Mark jobs with stale summary text as rejected. Returns count updated."""
+    con = get_db()
+    where = " OR ".join([f"LOWER(summary) LIKE ?" for _ in STALE_PATTERNS])
+    params = [f"%{p}%" for p in STALE_PATTERNS]
+    cursor = con.execute(
+        f"UPDATE jobs SET status = 'rejected', "
+        f"notes = COALESCE(notes,'') || ' [auto: stale posting]', "
+        f"updated_at = datetime('now') "
+        f"WHERE status = 'new' AND ({where})",
+        params,
+    )
+    n = cursor.rowcount
+    con.commit()
+    con.close()
+    return n
+
+
 def load_latest_json():
     """Find and load the most recent startup_jobs JSON file."""
     files = sorted(glob.glob(os.path.join(os.path.dirname(__file__), "startup_jobs_*.json")))
@@ -125,6 +166,7 @@ def import_jobs():
             pass
     con.commit()
     con.close()
+    cleanup_stale_jobs()
     return imported
 
 
@@ -243,6 +285,12 @@ def api_stats():
 def api_reimport():
     n = import_jobs()
     return jsonify({"imported": n})
+
+
+@app.route("/api/cleanup-stale", methods=["POST"])
+def api_cleanup_stale():
+    n = cleanup_stale_jobs()
+    return jsonify({"rejected": n})
 
 
 scan_status = {"running": False, "last_result": None}
