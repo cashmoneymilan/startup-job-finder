@@ -84,6 +84,24 @@ BLACKLISTED_DOMAINS = [
     "internsg.com",
 ]
 
+# Jobs must match at least one of these location keywords (case-insensitive).
+# Jobs with empty/unknown location are kept (mostly Exa results without location data).
+ALLOWED_LOCATIONS = [
+    "united states", "usa", "us", "remote",
+    "san francisco", "new york", "nyc", "seattle", "boston", "chicago",
+    "austin", "washington", "palo alto", "nashville", "honolulu",
+    "sf", "ca", "ny",
+    "amer", "namer", "north america",
+    "canada", "toronto", "ottawa", "montreal", "ontario", "vancouver",
+]
+
+
+def is_allowed_location(location):
+    if not location:
+        return True
+    loc = location.lower()
+    return any(kw in loc for kw in ALLOWED_LOCATIONS)
+
 STALE_PATTERNS = [
     "no longer accepting",
     "deadline has passed",
@@ -130,6 +148,12 @@ def cleanup_stale_jobs():
     # Delete blacklisted domain jobs entirely
     for domain in BLACKLISTED_DOMAINS:
         con.execute("DELETE FROM jobs WHERE url LIKE ?", (f"%{domain}%",))
+
+    # Delete jobs with non-NA locations
+    rows = con.execute("SELECT id, location FROM jobs WHERE location != ''").fetchall()
+    for row in rows:
+        if not is_allowed_location(row[1]):
+            con.execute("DELETE FROM jobs WHERE id = ?", (row[0],))
 
     con.commit()
     con.close()

@@ -38,6 +38,22 @@ BLACKLISTED_DOMAINS = [
     "internsg.com",
 ]
 
+ALLOWED_LOCATIONS = [
+    "united states", "usa", "us", "remote",
+    "san francisco", "new york", "nyc", "seattle", "boston", "chicago",
+    "austin", "washington", "palo alto", "nashville", "honolulu",
+    "sf", "ca", "ny",
+    "amer", "namer", "north america",
+    "canada", "toronto", "ottawa", "montreal", "ontario", "vancouver",
+]
+
+
+def is_allowed_location(location):
+    if not location:
+        return True
+    loc = location.lower()
+    return any(kw in loc for kw in ALLOWED_LOCATIONS)
+
 
 # ── API detection ────────────────────────────────────────────────────
 
@@ -265,6 +281,9 @@ def scan_portals(db_path=None, portals_path=None, dry_run=False, filter_company=
                     filtered += 1
                     continue
                 if not title_filter(job["title"]):
+                    filtered += 1
+                    continue
+                if not is_allowed_location(job.get("location", "")):
                     filtered += 1
                     continue
                 if job["url"] in seen_urls:
