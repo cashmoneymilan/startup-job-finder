@@ -34,6 +34,10 @@ DEFAULT_DB_PATH = os.path.join(BASE_DIR, "jobs.db")
 CONCURRENCY = 10
 FETCH_TIMEOUT = 10
 
+BLACKLISTED_DOMAINS = [
+    "internsg.com",
+]
+
 
 # ── API detection ────────────────────────────────────────────────────
 
@@ -257,6 +261,9 @@ def scan_portals(db_path=None, portals_path=None, dry_run=False, filter_company=
             offers = []
 
             for job in jobs:
+                if any(d in job["url"] for d in BLACKLISTED_DOMAINS):
+                    filtered += 1
+                    continue
                 if not title_filter(job["title"]):
                     filtered += 1
                     continue

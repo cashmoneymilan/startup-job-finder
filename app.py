@@ -80,6 +80,10 @@ def init_db():
     con.close()
 
 
+BLACKLISTED_DOMAINS = [
+    "internsg.com",
+]
+
 STALE_PATTERNS = [
     "no longer accepting",
     "deadline has passed",
@@ -103,6 +107,12 @@ def is_stale_summary(summary):
     return any(p in s for p in STALE_PATTERNS)
 
 
+def is_blacklisted_url(url):
+    if not url:
+        return False
+    return any(d in url for d in BLACKLISTED_DOMAINS)
+
+
 def cleanup_stale_jobs():
     """Mark jobs with stale summary text as rejected. Returns count updated."""
     con = get_db()
@@ -116,6 +126,11 @@ def cleanup_stale_jobs():
         params,
     )
     n = cursor.rowcount
+
+    # Delete blacklisted domain jobs entirely
+    for domain in BLACKLISTED_DOMAINS:
+        con.execute("DELETE FROM jobs WHERE url LIKE ?", (f"%{domain}%",))
+
     con.commit()
     con.close()
     return n
@@ -139,7 +154,7 @@ def import_jobs():
     imported = 0
     for j in jobs:
         url = j.get("url", "").rstrip("/")
-        if not url:
+        if not url or is_blacklisted_url(url):
             continue
         try:
             domain = url.split("/")[2]
