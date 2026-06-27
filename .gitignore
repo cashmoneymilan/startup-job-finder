@@ -1,7 +1,25 @@
-.vercel
-__pycache__
+# Python
+__pycache__/
 *.pyc
 .DS_Store
-.claude
+
+# Data outputs - personal, don't publish
+*.csv
+*.db
 *.db-shm
 *.db-wal
+*.log
+research/outputs/
+seen_urls.json
+jobs.db*
+auto_run.log
+
+# Vercel
+.vercel
+
+# Claude
+.claude
+
+# Env
+.env
+.env.local
