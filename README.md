@@ -68,9 +68,12 @@ Rows are matched by Opportunity URL, so repeated syncs do not create duplicates.
 
    - `GOOGLE_SHEETS_SPREADSHEET_ID` — the ID between `/d/` and `/edit` in the tracker URL.
    - `GOOGLE_SERVICE_ACCOUNT_JSON` — the complete service-account JSON, stored as one secret.
+   - `APP_API_TOKEN` — a long random value that protects every state-changing API action.
 
 Status and note changes sync automatically. To backfill all currently tracked
-jobs, send an authenticated `POST` request to `/api/sync/sheets`.
+jobs, send a `POST` request to `/api/sync/sheets` with the same token in the
+`X-App-Token` header. The dashboard asks for the token on the first action in
+each browser session and does not persist it beyond that session.
 
 ## License
 
