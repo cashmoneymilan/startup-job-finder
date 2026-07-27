@@ -414,10 +414,21 @@ let currentStatus = 'new';
 let debounceTimer = null;
 
 async function api(url, opts) {
-  const res = await fetch(url, {
-    headers: {'Content-Type': 'application/json'},
+  let token = sessionStorage.getItem('jobFinderApiToken') || '';
+  let res = await fetch(url, {
+    headers: {'Content-Type': 'application/json', ...(token ? {'X-App-Token': token} : {})},
     ...opts,
   });
+  if (res.status === 401 && opts?.method && opts.method !== 'GET') {
+    token = window.prompt('Enter the Job Finder app token') || '';
+    if (token) {
+      sessionStorage.setItem('jobFinderApiToken', token);
+      res = await fetch(url, {
+        headers: {'Content-Type': 'application/json', 'X-App-Token': token},
+        ...opts,
+      });
+    }
+  }
   return res.json();
 }
 
