@@ -14,13 +14,31 @@ import sys
 import json
 import sqlite3
 import glob
+import secrets
 from datetime import datetime
 from flask import Flask, request, jsonify, send_from_directory
 import threading
 
+from google_sheets_sync import is_configured as sheets_sync_configured
+from google_sheets_sync import sync_job
+
 app = Flask(__name__, static_folder="static")
 
 DB_PATH = os.path.join(os.path.dirname(__file__), "jobs.db")
+
+
+@app.before_request
+def protect_mutating_api_routes():
+    """Require a shared token for every state-changing API request."""
+    if not request.path.startswith("/api/") or request.method in ("GET", "HEAD", "OPTIONS"):
+        return None
+    expected = os.environ.get("APP_API_TOKEN")
+    if not expected:
+        return jsonify({"error": "APP_API_TOKEN is not configured"}), 503
+    provided = request.headers.get("X-App-Token", "")
+    if not secrets.compare_digest(provided, expected):
+        return jsonify({"error": "Authentication required"}), 401
+    return None
 
 
 def get_db():
@@ -271,8 +289,16 @@ def api_update_status(job_id):
         (status, job_id),
     )
     con.commit()
+    row = con.execute("SELECT * FROM jobs WHERE id = ?", (job_id,)).fetchone()
     con.close()
-    return jsonify({"ok": True})
+    sync = {"synced": False, "reason": "job_not_found"}
+    if row:
+        try:
+            sync = sync_job(dict(row))
+        except Exception as exc:
+            app.logger.exception("Google Sheets sync failed")
+            sync = {"synced": False, "reason": str(exc)}
+    return jsonify({"ok": True, "sheet_sync": sync})
 
 
 @app.route("/api/jobs/<int:job_id>/notes", methods=["POST"])
@@ -285,8 +311,40 @@ def api_update_notes(job_id):
         (notes, job_id),
     )
     con.commit()
+    row = con.execute("SELECT * FROM jobs WHERE id = ?", (job_id,)).fetchone()
     con.close()
-    return jsonify({"ok": True})
+    sync = {"synced": False, "reason": "job_not_found"}
+    if row:
+        try:
+            sync = sync_job(dict(row))
+        except Exception as exc:
+            app.logger.exception("Google Sheets sync failed")
+            sync = {"synced": False, "reason": str(exc)}
+    return jsonify({"ok": True, "sheet_sync": sync})
+
+
+@app.route("/api/sync/sheets", methods=["POST"])
+def api_sync_sheets():
+    """Backfill all tracked jobs to the configured Google Sheet."""
+    if not sheets_sync_configured():
+        return jsonify({"error": "Google Sheets sync is not configured"}), 503
+
+    con = get_db()
+    rows = con.execute(
+        "SELECT * FROM jobs WHERE status IN ('interested', 'saved', 'applied', 'rejected') "
+        "ORDER BY updated_at ASC"
+    ).fetchall()
+    con.close()
+
+    synced = 0
+    errors = []
+    for row in rows:
+        try:
+            result = sync_job(dict(row))
+            synced += int(result.get("synced", False))
+        except Exception as exc:
+            errors.append({"id": row["id"], "error": str(exc)})
+    return jsonify({"synced": synced, "errors": errors, "total": len(rows)})
 
 
 @app.route("/api/stats")
