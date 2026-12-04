@@ -2,3 +2,5 @@ flask
 requests
 pyyaml
 gunicorn
+
+openpyxl>=3.1

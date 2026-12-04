@@ -1,0 +1,1007 @@
+[
+  {
+    "title": "Christina Qi left a hedge fund trading $7 billion a day. Her new startup just raised $97 million | F",
+    "url": "https://fortune.com/2026/07/09/christina-qi-left-a-hedge-fund-trading-7-billion-a-day-for-a-farm-in-utah-startup-raised-97-million-to-rival-bloomberg-lseg-databento/",
+    "domain": "fortune.com",
+    "summary": "- Startup/company mentioned: Databento\n- Founder: Christina Qi\n- Previous firm she came from: Domeyard LP (a high-frequency trading hedge fund)\n- What the company does: Databento is a market data infrastructure company that provides data services for trading and finance (built by a former high-frequency trader who shut down Domeyard to start it). It has achieved profitability with a small team (about 24 employees) and recently raised $97 million.\n- Are they hiring: The article notes profitabilit",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "ex-Jump Trading founder CEO startup",
+    "source_category": "founder"
+  },
+  {
+    "title": "From Prestigious Hedge Fund Quant to $95M Founder",
+    "url": "https://www.eomag.io/article/qfex-annanay-kapila",
+    "domain": "eomag.io",
+    "summary": "- Company/startup mentioned: QFEX (a next-generation 24/7 global stock exchange)\n- Founder: Annanay Kapila (CEO)\n- Previous quant/trading firms he worked for: Flow Traders (Dutch high-frequency trading firm) and Tower Research Capital (American quant trading firm)\n- What the company does: Builds a fairer, more efficient stock trading infrastructure that aims to consolidate front- and middle-office functions (trading, interface, clearing, risk management, settlement) into a single, low-friction p",
+    "quant_firms_mentioned": [
+      "flow traders",
+      "tower research"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "ex-Jump Trading founder CEO startup",
+    "source_category": "founder"
+  },
+  {
+    "title": "Who Is Keone Hon | The Jump Trader Who Built Monad | 2026",
+    "url": "https://phemex.com/academy/keone-hon-monad-founder-fastest-evm-chain",
+    "domain": "phemex.com",
+    "summary": "- Company/startup mentioned: Monad, a Layer-1 blockchain compatible with Ethereum.\n- Founder(s) and background: Keone Hon (CEO) co-founded Monad in 2022; previously spent about eight years at Jump Trading, culminating in leadership of Jump\u2019s crypto division and blockchain research.\n- From which quant/trading firm: Jump Trading (high-frequency trading firm); Hon built ultra-low-latency systems there.\n- What the company does: Monad aims to reinvent underlying engine for Ethereum-compatible smart c",
+    "quant_firms_mentioned": [
+      "jump trading"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "ex-Jump Trading founder CEO startup",
+    "source_category": "founder"
+  },
+  {
+    "title": "Former Citadel Securities quant builds $2bn China hedge fund - Hedgeweek",
+    "url": "https://www.hedgeweek.com/former-citadel-securities-quant-builds-2bn-china-hedge-fund/",
+    "domain": "hedgeweek.com",
+    "summary": "ZenX Quant is the company mentioned. It was founded by Han Jiarui (Han Jiaru) in 2021 after he left Citadel Securities. Han previously built his career at several quant firms, including Barclays Global Investors, Two Sigma, PCA Investments, and Citadel Securities (where he worked until 2021).\n\nWhat the company does:\n- ZenX Quant is a Shenzhen-based hedge fund/quant firm focusing on quantitative investment strategies.\n- It has expanded its assets to about RMB 14 billion (~$2 billion) as of April,",
+    "quant_firms_mentioned": [
+      "citadel",
+      "two sigma"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "left Citadel to build a startup",
+    "source_category": "founder"
+  },
+  {
+    "title": "Umesh Subramanian Joins Motive Partners for Fintech AI \u2014 The AI Chronicle",
+    "url": "https://theaicronicle.com/en/news/companies/former-citadel-cto-umesh-subramanian-joins-motive-partners-ai",
+    "domain": "theaicronicle.com",
+    "summary": "Summary tailored to your questions:\n\n- Company/startup mentioned: Motive Partners (fintech-focused private equity firm) and its in-house innovation lab, Motive Create.\n- Who founded it: Motive Partners was founded by managing partners in fintech private equity; the article does not specify a founder by name.\n- Quant/trading firm the person came from: Umesh Subramanian came from Citadel (former Chief Technology Officer).\n- What the company does (the organization in question): Motive Partners is a",
+    "quant_firms_mentioned": [
+      "citadel"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "left Citadel to build a startup",
+    "source_category": "founder"
+  },
+  {
+    "title": "Kelvin Leung Left One of the World's Top Trading Firms for AI",
+    "url": "https://www.distractify.com/p/kelvin-leung-left-one-of-the-worlds-top-trading-firms-for-ai-heres-why",
+    "domain": "distractify.com",
+    "summary": "- Company/startup mentioned: The AI-focused hedge fund co-founded by Kelvin Leung (not named in the excerpt, but described as an AI-focused hedge fund).\n- Founder: Kelvin Leung (co-founder of the AI-focused hedge fund).\n- Previous quant/trading firm: Optiver (Kelvin Leung worked as a quantitative researcher and trader there, building and scaling US equity options strategies).\n- What the company does: The referenced venture is an AI-focused hedge fund\u2014focuses on applying AI/quant strategies to tr",
+    "quant_firms_mentioned": [
+      "optiver"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "left Citadel to build a startup",
+    "source_category": "founder"
+  },
+  {
+    "title": "How I Quit BCG to Build an AI Robotics Startup at 25 | From Consultant to Founder (2026)",
+    "url": "https://andstiosis.com/article/how-i-quit-bcg-to-build-an-ai-robotics-startup-at-25-from-consultant-to-founder",
+    "domain": "andstiosis.com",
+    "summary": "Summary:\n- Startup mentioned: Remy AI\n- Founder: Oscar Brisset (cofounder: Ben Kaye)\n- Former firm: Brisset worked at BCG (Boston Consulting Group) before quitting to pursue the startup; not a quant or trading firm.\n- What the company does: Remy AI adapts warehouse robots to changing conditions, aiming to improve logistics automation.\n- Hiring status: The article notes acceptance into Y Combinator Winter 2026 and fundraising momentum but does not provide current hiring details. For up-to-date op",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "left Jane Street to start a company",
+    "source_category": "founder"
+  },
+  {
+    "title": "The 26-year-old who quit his Oxford PhD to start a robotics company - Digital Journal",
+    "url": "https://www.digitaljournal.com/tech-science/the-26-year-old-who-quit-his-oxford-phd-to-start-a-robotics-company/article",
+    "domain": "digitaljournal.com",
+    "summary": "Summary:\n- Company/startup: Remy AI\n- Founders: Ben Kaye (co-founder and CTO) and Oscar Brisset (Oxford classmate)\n- Background: Kaye left his Oxford PhD; the article notes his move from academia after joining with Brisset to start Remy AI\n- What they do: Build a physical AI platform for warehouse automation; robots that perform dexterous, judgement-dependent tasks in challenging environments\n- Hiring status: The provided content does not mention current hiring status or open positions\n- Notable",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "left Jane Street to start a company",
+    "source_category": "founder"
+  },
+  {
+    "title": "Because I Had To | Ry Walker",
+    "url": "https://rywalker.com/because-i-had-to",
+    "domain": "rywalker.com",
+    "summary": "- Companies mentioned and founders:\n  - Differential (co-founded by the author, Ry Walker). Background: a meteor development shop; the author left to work on product-focused ventures.\n  - Astronomer (co-founded after leaving Differential). Key figures: Maxime Beauchemin (creator of Apache Airflow) as advisor; Joe Otto hired as CEO #2.\n  - Tembo (founded by the author after Astronomer). Focus: AI coding agent orchestration; started as a Postgres company and pivoted to AI agents.\n\n- Founding and p",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "left Jane Street to start a company",
+    "source_category": "founder"
+  },
+  {
+    "title": "Deviation Capital Launches with $2B AUM Following Spinout from Two Sigma | Morningstar",
+    "url": "https://www.morningstar.com/news/business-wire/20260504832753/deviation-capital-launches-with-2b-aum-following-spinout-from-two-sigma",
+    "domain": "morningstar.com",
+    "summary": "Deviation Capital, an early-stage venture capital firm, launched as an independent spinout from Two Sigma Ventures (the venture arm of quantitative trading firm Two Sigma). The spinout acquired management of TSV funds, bringing in about $2B AUM. Founders/leadership include Colin Beirne (founded the predecessor), Dusan Perovic, Sidney Costabile, and Jonathan Golden (joining to lead SF office). Deviation backs technical founders at the intersection of data, software, and advanced computing, invest",
+    "quant_firms_mentioned": [
+      "two sigma"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "left Two Sigma to found a company",
+    "source_category": "founder"
+  },
+  {
+    "title": "Why I built Quantor \u2014 a founder's story about FOMO, revenge trades, and what discipline actually cos",
+    "url": "https://quantorsaas.app/blog/why-i-built-quantor",
+    "domain": "quantorsaas.app",
+    "summary": "- Company/startup mentioned: Quantor (Quantor SaaS)  \n- Founder: The Quantor founder (the author of the post) \u2014 identifies as the founder of Quantor.  \n- Prior firm background: The article does not state a specific quant firm or trading firm the founder came from; it emphasizes personal experience with FOMO and revenge trades rather than prior employer details.  \n- What the company does: Quantor is a Telegram-controlled crypto trading bot that runs users\u2019 existing trading rules in PAPER for free",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "startup founded by former quantitative developer",
+    "source_category": "founder"
+  },
+  {
+    "title": "Two founders, one mission: Elastics raises $2M to open Quant trading to everyone - Build Press",
+    "url": "https://buildpress.com.ro/two-founders-one-mission-elastics-raises-2m-to-open-quant-trading-to-everyone/",
+    "domain": "buildpress.com.ro",
+    "summary": "Summary:\n\n- Company/startup: Elastics\n- Founders: Szymon Pawica and Mateusz Brodowicz\n- Founder backgrounds / prior firms: Pawica is a former Goldman Sachs professional and NYU Stern graduate; Brodowicz is a mathematician from the University of Houston who built quantitative models for a prediction-markets fund.\n- What the company does: Elastics is building an AI-native operating system for prediction markets and quantitative trading, providing individual traders with automated research, executi",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "startup team formerly at quantitative trading firms",
+    "source_category": "founder"
+  },
+  {
+    "title": "The Two Most Secretive Quant Firms You Have Never Heard Of Are Quietly Rewriting the Rules of Money ",
+    "url": "https://blog.stackademic.com/the-two-most-secretive-quant-firms-you-have-never-heard-of-are-quietly-rewriting-the-rules-of-money-64e4ff67afd4",
+    "domain": "blog.stackademic.com",
+    "summary": "Summary:\n\n- Radix Trading\n  - Founded by: Benjamin Blander and Michael Rauchman (2012)\n  - Origin/previous firms: Blander ran Citadel\u2019s high-frequency trading group; Rauchman was chief technology officer at GETCO (which became part of KCG Holdings)\n  - What it does: Describes itself as the \u201cUltimate Automated Trading Business\u201d powered by technology to identify pricing inefficiencies across liquid, electronically traded assets. It emphasizes research-led trading funded by the firm\u2019s own capabilit",
+    "quant_firms_mentioned": [
+      "citadel",
+      "radix"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "startup with team from Citadel Two Sigma Jane Street",
+    "source_category": "founder"
+  },
+  {
+    "title": "Helical raises $10M for virtual AI lab that operates at pharma scale to make in-silico discovery rep",
+    "url": "https://businessnewsthisweek.com/technology/helical-raises-10m-for-virtual-ai-lab-that-operates-at-pharma-scale-to-make-in-silico-discovery-reproducible/",
+    "domain": "businessnewsthisweek.com",
+    "summary": "Summary:\n\n- Company/startup: Helical\n- Founders and background: Founded in early 2024 by three school friends: Rick Schneider (built tech at Amazon; helped Celonis scale in France and Japan), Maxime Allard (led data science teams at IBM; pursuing PhD in reinforcement learning and robotics), and Mathieu Klop (cardiologist and genomics researcher).\n- Quant/finance background: The founders\u2019 prior experiences include tech and data science leadership at Amazon, IBM, and related roles, but there is no",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "startup with team from Citadel Two Sigma Jane Street",
+    "source_category": "founder"
+  },
+  {
+    "title": "Hypha Emerges From Stealth, Announces a $50M Seed Round",
+    "url": "https://www.cityam.com/hypha-emerges-from-stealth-announces-a-50m-seed-round/",
+    "domain": "cityam.com",
+    "summary": "Summary:\n- Company/startup mentioned: Hypha\n- Founders: Peter Wang and Simcha Hyman\n- Quant/trading firm background: The article does not state that the founders came from a specific quant or trading firm; it notes their backgrounds broadly and that Hypha aims to serve investors, lenders, and owners in asset management. (The piece highlights investors and customers and mentions a diverse leadership team with backgrounds at major tech firms, but no specific prior quant/trading employer for the fo",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "startup with team from Citadel Two Sigma Jane Street",
+    "source_category": "founder"
+  },
+  {
+    "title": "Why This Ex-Quant Quit a $10B/Day Job to Build a 24/7 Stock Exchange | QFEX, Annanay Kapila - TechFo",
+    "url": "https://techfounder.tv/why-this-ex-quant-quit-a-10b-day-job-to-build-a-24-7-stock-exchange-qfex-annanay-kapila/",
+    "domain": "techfounder.tv",
+    "summary": "Summary:\n\n- Company/startup mentioned: QFEX (a 24/7 global stock exchange)\n- Founder: Annanay Kapila\n- Previous firm: He ran trading strategies at a top hedge fund, managing around $10B per day (high-frequency trading environment)\n- What the company does: QFEX aims to build a 24/7 stock exchange, rebuilding traditional markets with round-the-clock trading and modernized architecture\n- Hiring status: The interview notes fundraising activity (raised at a $95M pre-revenue valuation) and ongoing eff",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "left high frequency trading to start a company",
+    "source_category": "founder"
+  },
+  {
+    "title": "Quantitative Developer \u2013 Prop Trading - Sartre Group",
+    "url": "https://www.sartregroup.com/job/quantitative-developer-prop-trading/",
+    "domain": "sartregroup.com",
+    "summary": "Summary:\n\n- Company/startup mentioned: Sartre Group.\n- Founding/origins: The listing does not specify founders or the exact origin story.\n- Quant/trading firm background: Sartre Group is a technology-centric investment firm that partners with a sophisticated proprietary trading firm; the role described is for a Quantitative Developer within Sartre Group\u2019s prop trading initiative.\n- What the company does: Builds and scales quantitative trading capabilities, connecting research to production, with",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "startup hiring quantitative developers from trading firms",
+    "source_category": "hiring"
+  },
+  {
+    "title": "Quantitative Developer - Algorithmic Options Trading | Hirequorum",
+    "url": "https://hirequorum.liveblog365.com/job/quantitative-developer-algorithmic-options-trading",
+    "domain": "hirequorum.liveblog365.com",
+    "summary": "- Company/startup mentioned: Hirequorum\n- Founders/formation details: Not specified in the provided content\n- Previous firm affiliations of personnel: Not specified in the provided content\n- What the company does: A venture studio with a prop shop that runs options strategies using its own capital; they develop live trading systems and build their own products, focusing on systematic options trading and software-driven market strategies.\n- Are they hiring: Yes, they are hiring a Quantitative Dev",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "startup hiring quantitative developers from trading firms",
+    "source_category": "hiring"
+  },
+  {
+    "title": "Quant Developer (Remote / Global) \u2014 OrgaX LLC | Quickswoop",
+    "url": "https://quickswoop.infinityfree.me/job/quant-developer-remote-global-orgax-llc-7",
+    "domain": "quickswoop.infinityfree.me",
+    "summary": "- Company/startup mentioned: OrgaX LLC (as presented on Quickswoop)\n- Founder(s): The provided excerpt does not mention any founder(s).\n- Origin/previous firm: The excerpt does not state a prior company or trading firm the founders came from.\n- What the company does: OrgaX LLC is a quantitative research and algorithmic trading company focused on high-performance automated strategies for gold (XAUUSD) and digital assets. Core work includes systematic execution, structural liquidity modeling, and ",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "startup hiring quantitative developers from trading firms",
+    "source_category": "hiring"
+  },
+  {
+    "title": "Quantitative Developer, Trading team | Hirro",
+    "url": "https://hirro.kesug.com/job/quantitative-developer-trading-team",
+    "domain": "hirro.kesug.com",
+    "summary": "Answer:\n\n- Company/startup mentioned: Hirro (as the hiring platform listing this role).\n- Founding/founding details: Not provided in the job listing.\n- What quant/trading firm they came from: The listing does not specify any prior employer or founding team for Hirro or the role.\n- What the company does: Hirro is a remote-friendly platform posting a Quantitative Developer role for a Trading team, focusing on machine learning pipelines, market microstructure research tooling, portfolio optimizatio",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "startup hiring quantitative developers from trading firms",
+    "source_category": "hiring"
+  },
+  {
+    "title": "Monaco Trading - Lead Quantitative Developer at Sei Labs \u00b7 JobsRadar",
+    "url": "https://jobs-radar.com/job/monaco-trading-lead-quantitative-developer-at-sei-labs-d63f0f",
+    "domain": "jobs-radar.com",
+    "summary": "- Company/startup mentioned: Sei Labs\n- Founders/initial team: Not specified in the provided content\n- Previous employer/background of the role\u2019s leader: No explicit prior firm listed for the candidate\n- What the company does: Sei Labs operates Monaco, a unified, high-performance trading engine for spot, perpetuals, and prediction markets, with cross-asset risk engines and liquidity across crypto and traditional assets. It emphasizes sub-millisecond execution, institutional depth, and a risk-fir",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "startup hiring quantitative developers from trading firms",
+    "source_category": "hiring"
+  },
+  {
+    "title": "Quantitative Developer - Durlston Partners",
+    "url": "https://durlstonpartners.com/jobs/quantitative-developer/",
+    "domain": "durlstonpartners.com",
+    "summary": "Summary:\n\n- Company/startup mentioned: Durlston Partners.\n- Founding/founding history details: Not provided in the page.\n- Previous firm the founders came from: Not stated.\n- What the company does: Durlston Partners is a systematic hedge fund/quantitative investment firm that operates in quantitative research and systematic trading; the specific role described is for a Quantitative Developer within the Commodities team, integrating research, data infrastructure, and live trading.\n- Are they hiri",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "startup hiring quantitative developers from trading firms",
+    "source_category": "hiring"
+  },
+  {
+    "title": "Product Software Engineering - Quantitative Modeling | Careerport",
+    "url": "https://careerport.is-great.net/job/product-software-engineering-quantitative-modeling",
+    "domain": "careerport.is-great.net",
+    "summary": "- Company/startup mentioned: Careerport (Careerport.is-great.net) \n- Founders: Not specified in the provided content.\n- Quant/trading firm origin: Not specified in the provided content.\n- What the company does: They are seeking Product Software Engineers to commercialize research software that combines symbolic algorithms with state-of-the-art LLMs to enable multi-step analysis, verifiable reasoning paths, and uncertainty assessment. The role focuses on productizing the system, developing use-ca",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "startup looking for ex-quant engineers",
+    "source_category": "hiring"
+  },
+  {
+    "title": "DeepFin Research | Quantitative Trading and Deep Learning",
+    "url": "https://deepfinresearch.com/",
+    "domain": "deepfinresearch.com",
+    "summary": "Summary:\n- Company: DeepFin Research\n- Founding: The page does not specify founders by name.\n- Origins: Describes itself as a quantitative trading firm; no explicit prior firm or founder background is listed.\n- What they do: A systematic trading firm applying deep learning, quantitative research, and engineering to build intelligent trading systems that operate across various market conditions. They emphasize integrated research and execution with in-house core systems and scalable infrastructur",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "startup looking for ex-quant engineers",
+    "source_category": "hiring"
+  },
+  {
+    "title": "Baselion \u2014 Institutional Quantitative Trading Intelligence",
+    "url": "https://baselion.ai/",
+    "domain": "baselion.ai",
+    "summary": "Summary tailored to your questions:\n\n- Company/startup mentioned: Baselion (Baselion.ai)\n- Founders: Not specified in the provided content\n- Founding/affiliation details: Not specified in the provided content\n- What the company does: Baselion offers institutional-grade quantitative trading intelligence and real-time order-flow analytics for Hyperliquid perpetuals. It provides infrastructure-grade signals, Level-2 order book snapshots with sub-50ms latency, a Predictive Signal Engine (directional",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "startup looking for ex-quant engineers",
+    "source_category": "hiring"
+  },
+  {
+    "title": "Software Engineer, Modeling Engineering | Hirevector",
+    "url": "https://hirevector.liveblog365.com/job/software-engineer-modeling-engineering",
+    "domain": "hirevector.liveblog365.com",
+    "summary": "Summary:\n\n- Company/startup mentioned: Two Sigma\n- Founder(s): Not specified in the listing (Two Sigma was founded in 2001 by John L. Overdeck, David Siegel, and Mark Schwartz, though the job page does not name founders)\n- What quant firm/trading firm they came from: Two Sigma is a leading quantitative investment management and trading firm; the listing describes it as combining technology, AI, and data science to capitalize on market opportunities.\n- What the company does: Uses machine learning",
+    "quant_firms_mentioned": [
+      "two sigma"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "we hire from Jane Street Citadel Two Sigma",
+    "source_category": "hiring"
+  },
+  {
+    "title": "Quantitative Software Engineer: Quantitative Components | Hirenixa",
+    "url": "https://hirenixa.10001mb.com/job/quantitative-software-engineer-quantitative-components",
+    "domain": "hirenixa.10001mb.com",
+    "summary": "Summary:\n\n- Company mentioned: Two Sigma (quantitative investment management and trading firm)\n- Founding and origin: Two Sigma was founded in 2001 and is headquartered in New York, NY.\n- Founders/origin details in the listing: The page does not specify the founders or the exact origins beyond stating Two Sigma as the employer.\n- What the company does: It uses machine learning, distributed computing, and research to guide trading and investment strategies.\n- Hiring status and role: They are hiri",
+    "quant_firms_mentioned": [
+      "two sigma"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "we hire from Jane Street Citadel Two Sigma",
+    "source_category": "hiring"
+  },
+  {
+    "title": "Quantitative Researcher - Full-Time Campus Hire | Joblume",
+    "url": "https://joblume.totalh.net/job/quantitative-researcher-full-time-campus-hire",
+    "domain": "joblume.totalh.net",
+    "summary": "Summary:\n\n- Company mentioned: Two Sigma (a quantitative investment management and trading firm).\n- Founding details: Two Sigma was founded in 2001; headquarters in New York, NY.\n- Origin of founders: The page does not specify the founders by name.\n- What the company does: Uses machine learning, distributed computing, and research to develop and test sophisticated investment models and analyze market behavior.\n- Hiring status: Yes, they are hiring for a Quantitative Researcher - Full-Time Campus",
+    "quant_firms_mentioned": [
+      "two sigma"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "we hire from Jane Street Citadel Two Sigma",
+    "source_category": "hiring"
+  },
+  {
+    "title": "Software Engineer, Modeling Engineering | Wfh",
+    "url": "https://wfh.hstn.me/job/software-engineer-modeling-engineering",
+    "domain": "wfh.hstn.me",
+    "summary": "Summary:\n\n- Company: Two Sigma\n- Founder: Not specified in the listing (Two Sigma was founded in 2001; founders are John Overdeck and David Siegel, though not stated in the job page itself)\n- Origin/Prev firm: The listing describes Two Sigma as a leading quantitative investment management and trading firm; it does not indicate a predecessor company.\n- What they do: A technology-driven quantitative investment management and trading firm that uses machine learning, distributed computing, and data ",
+    "quant_firms_mentioned": [
+      "two sigma"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "we hire from Jane Street Citadel Two Sigma",
+    "source_category": "hiring"
+  },
+  {
+    "title": "C++ Software Engineer for Ultra-Low-Latency Trading Systems at tardis group - Hong Kong Sar | Visa S",
+    "url": "https://jaabz.com/jobs/182929-senior-c-developer-low-latency",
+    "domain": "jaabz.com",
+    "summary": "Summary:\n\n- Company/startup mentioned: tardis group (Hong Kong Special Administrative Region).\n- Founding/origin details: Not provided in the excerpt.\n- Previous/related firm: Described as a leading global proprietary trading firm and hedge fund; no specific prior firm founder or lineage given.\n- What the company does: Builds and optimizes ultra-low-latency trading systems; designs high-performance trading infrastructure and latency/scalability solutions in collaboration with traders and quant r",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "startup job posting C++ low latency ex-quant",
+    "source_category": "hiring"
+  },
+  {
+    "title": "Low Latency C++ Developer - WorldQuant | Cake",
+    "url": "https://www.cake.me/companies/WorldQuant/jobs/4649328006-low-latency-c-developer-151f5df3223d61f90dd38f17d93800?locale=en",
+    "domain": "cake.me",
+    "summary": "Summary:\n- Company: WorldQuant\n- Founder: Igor Tulchinsky (founded in 2007)\n- Background: Global quantitative asset management firm with a belief in global talent and opportunities; currently has over 1,000 employees across 26 offices; manages more than $7 billion in assets (assets under management).\n- What they do: Develop and deploy systematic financial strategies and alphas across multiple asset classes and global markets; produce high-quality predictive signals via their proprietary research",
+    "quant_firms_mentioned": [
+      "worldquant"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "startup job posting C++ low latency ex-quant",
+    "source_category": "hiring"
+  },
+  {
+    "title": "Find Prop Trading Firms Hiring Engineers (2026)",
+    "url": "https://origami.chat/blog/find-prop-trading-firms-hiring-engineers",
+    "domain": "origami.chat",
+    "summary": "Summary:\n\n- Company/startup mentioned: Origami (origami.chat)\n- Founder(s): Not specified in the provided excerpt (Origami is presented as a platform/service; founder names aren\u2019t given here).\n- What quant/trading firms they originate from: Origami positions itself as a tool to find prop trading firms that hire engineers; it notes many prop shops don\u2019t publicly advertise and aren\u2019t in traditional databases. It references various types of firms (high-frequency traders like Jane Street, Tower Rese",
+    "quant_firms_mentioned": [
+      "jane street",
+      "jump trading",
+      "hudson river",
+      "imc",
+      "susquehanna",
+      "optiver",
+      "tower research",
+      "akuna"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "hiring engineers from prop trading firms",
+    "source_category": "hiring"
+  },
+  {
+    "title": "Software Engineer - Realtime Quant Frameworks | G-Research",
+    "url": "https://www.gresearch.com/vacancies/software-engineer-realtime-quant-frameworks/",
+    "domain": "gresearch.com",
+    "summary": "- Company: G-Research (Quantitative research and trading focused firm)\n- Founders: Not stated on the page; no founder information provided\n- Origin/Background: The page describes G-Research as an organization uniting researchers and engineers to build a world-class quantitative framework for trading; no prior founder details or origin story given\n- What they do: Build and operate a high-scale, automated quantitative trading platform; provide real-time, distributed systems to support researchers;",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "hiring engineers from prop trading firms",
+    "source_category": "hiring"
+  },
+  {
+    "title": "Software Engineer - Nicoll Curtin",
+    "url": "https://www.nicollcurtin.com/jobs/software-engineer-48385/",
+    "domain": "nicollcurtin.com",
+    "summary": "Summary:\n- Company/startup mentioned: Nicoll Curtin (recruitment firm)\n- Founder information: Not provided in the extracted content\n- Quant/trading firm background: The job description refers to a prop trading firm and describes roles at a high-speed trading environment, but Nicoll Curtin is the recruiter, not the trading firm itself\n- What the company does: The listing describes a Software Engineer role focusing on high-speed trading systems, algorithm development, high-speed data processing, a",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "hiring engineers from prop trading firms",
+    "source_category": "hiring"
+  },
+  {
+    "title": "@gsolaril - Quant developer / trading systems | Hire now",
+    "url": "https://remoteyeah.com/@gsolaril",
+    "domain": "remoteyeah.com",
+    "summary": "Summary:\n\n- Company/startup mentioned: OTS Trading DMCC (Lead quantitative developer 2024\u20132025)\n- Founder(s) not specified in the excerpt.\n- Previous firms/holds: Lead quantitative developer at OTS Trading DMCC; Quantitative developer at Profluent Trading INC (2022\u20132023); Quantitative developer at Vitrex SA (2019\u20132022).\n- What they do: Quant developer focusing on building and operating production trading systems, multi-strategy portfolios, low-latency trading infrastructure, data/execution pipel",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "looking for engineers with trading systems experience startup",
+    "source_category": "hiring"
+  },
+  {
+    "title": "Low-Latency Quant Developer - Python/C++ Opening at Leadingnation in Central and Western, Hong Kong,",
+    "url": "https://www.techjobasia.com/jobs/wOS9dJd2S4-qtzXwF7zLrg---Low-Latency-Quant-Developer---Python-C++",
+    "domain": "techjobasia.com",
+    "summary": "Summary:\n\n- Company/startup mentioned: Leadingnation (Hong Kong-based firm listing on TechJobAsia)\n- Founding information: Not provided in the page excerpt\n- Quant/trading firm background: Described as a global hedge fund recruiting for low-latency trading roles; specific prior firm origin of the company not stated\n- What the company does: Trading/quant finance firm developing low-latency trading systems; collaborates with traders and quantitative researchers to create trading strategies\n- Are t",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "hiring C++ developers from hedge funds",
+    "source_category": "hiring"
+  },
+  {
+    "title": "Founding Backend Engineer (python) - Albert Bow",
+    "url": "https://albertbow.com/jobs/founding-backend-engineer-python-3613069/",
+    "domain": "albertbow.com",
+    "summary": "- Company/startup mentioned: Albert Bow (founding recruiter listing for a Founding Backend Engineer role)\n- Who founded it: Not specified in the job listing\n- What quant/trading firm did they come from: Not stated; the job post mentions potential target firms (e.g., IMC, Optiver, Flow, SIG, DRW, Jump, HRT) but does not indicate a founder\u2019s previous firm\n- What the company does: Building a next-generation systematic trading firm starting with prediction markets as the initial beachhead, focusing ",
+    "quant_firms_mentioned": [
+      "hrt",
+      "imc",
+      "drw",
+      "sig",
+      "optiver"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "startup wants engineers from quant firms low latency",
+    "source_category": "hiring"
+  },
+  {
+    "title": "FULL STACK PYTHON DEVELOPER \u2014 AI &amp; CRYPTO MARKET ANALYSIS | Zenvora",
+    "url": "https://zenvora.liveblog365.com/remote-jobs/full-stack-python-developer-ai-crypto-market-analysis",
+    "domain": "zenvora.liveblog365.com",
+    "summary": "Summary tailored to your questions:\n\n- Company/startup mentioned: Zenvora. The listing is titled \u201cFULL STACK PYTHON DEVELOPER \u2014 AI & CRYPTO MARKET ANALYSIS | Zenvora.\u201d\n- Founding details: The job posting does not provide information about who founded Zenvora.\n- Quant/trading firm origin: The posting does not indicate that Zenvora or its founders came from a specific quant or trading firm.\n- What the company does: Zenvora appears to operate a production-grade crypto market-structure analysis plat",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "come work at our startup if you're tired of trading",
+    "source_category": "hiring"
+  },
+  {
+    "title": "Experienced Trader, Trading Ops - Arbitrage or Market Making (US Timezone) | Hirequill",
+    "url": "https://hirequill.liveblog365.com/job/experienced-trader-trading-ops-arbitrage-or-market-making-us-timezone",
+    "domain": "hirequill.liveblog365.com",
+    "summary": "Summary:\n\n- Company/startup mentioned: Auros (cryptocurrency market-making and liquidity provider). \n- Founder details: The listing does not specify the founder(s). No founder information is provided in the extracted content.\n- Previous affiliations of founders/lead: Not stated in the page.\n- What the company does: Auros specializes in liquidity provision and market-making for digital assets, trading across 10+ global locations and connecting to 50+ venues; aims to enable 24/7 trading and high-v",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "come work at our startup if you're tired of trading",
+    "source_category": "hiring"
+  },
+  {
+    "title": "Senior Software Engineer - OTC - Gravity Team",
+    "url": "https://careers.gravityteam.co/jobs/7279706-senior-software-engineer-perps-trading-team",
+    "domain": "careers.gravityteam.co",
+    "summary": "Summary:\n\n- Company/startup mentioned: Gravity Team (Gravity Team, a quantitative proprietary trading firm).\n- Founders: Not specified in the provided text.\n- Previous firm/experience of founders: Not specified in the provided text.\n- What the company does: Gravity Team builds a proprietary OTC trading platform from scratch\u2014an internal desk mini-exchange for high-value, high-frequency crypto trades with institutional precision. They aim to balance supply and demand across crypto markets globally",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "come work at our startup if you're tired of trading",
+    "source_category": "hiring"
+  },
+  {
+    "title": "Ex-Hedge Fund Star Christina Qi's New Startup Lands $97M \u2014 The Entrepreneur Story",
+    "url": "https://theentrepreneurstory.com/articles/news-startup/ex-hedge-fund-star-christina-qis-new-startup-lands-97m",
+    "domain": "theentrepreneurstory.com",
+    "summary": "- Company/startup mentioned: Databento\n- Founder: Christina Qi (co-founder and CEO)\n- Quant/trading firm she came from: Domeyard (co-founder and former CEO); Domeyard was later acquired by Hudson River Trading (HRT) in 2022\n- What the company does: Databento provides democratized, institutional-grade financial market data for AI/ML and quantitative finance, with a flexible pay-as-you-go data model to disrupt high-cost data providers\n- Are they hiring: Yes. Databento plans to rapidly expand, aimi",
+    "quant_firms_mentioned": [
+      "hrt",
+      "hudson river"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "left Citadel to join a startup",
+    "source_category": "twitter"
+  },
+  {
+    "title": "Quant trading firm Jane Street plans data center - report - DCD",
+    "url": "https://www.datacenterdynamics.com/en/news/quant-trading-firm-jane-street-plans-data-center-report/",
+    "domain": "datacenterdynamics.com",
+    "summary": "Summary:\n- Company/startup mentioned: CoreWeave (cloud/GPU compute provider) is explicitly named as a partner with Jane Street; Jane Street previously led a $650M funding round for CoreWeave in 2024.\n- Founder(s): CoreWeave was founded by Trent Sullivan and others (noted in various sources as CoreWeave co-founders). The article here does not specify founders, but CoreWeave is the company referenced.\n- Quant/trading firm involved: Jane Street, a quantitative trading firm founded in 2000.\n- What t",
+    "quant_firms_mentioned": [
+      "jane street"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "left Jane Street building something new",
+    "source_category": "twitter"
+  },
+  {
+    "title": "Jane Street Plans New Data Center as Compute Power Runs Scarce",
+    "url": "https://news.bloomberglaw.com/crypto/jane-street-plans-new-data-center-as-compute-power-runs-scarce",
+    "domain": "news.bloomberglaw.com",
+    "summary": "Summary:\n\n- Company/startup mentioned: Jane Street Group (Jane Street).\n- Founder(s): Jane Street was founded by Rob Granick and Marc O\u2019Brien (the firm\u2019s co-founders).\n\n- Previous firm they came from: Jane Street founders previously worked in the quantitative/trading space at Jane Street itself; the article notes Jane Street as a market-making/quant trading firm planning a new data center, not a transfer from another specific firm for the founders.\n\n- What the company does: Jane Street is a mark",
+    "quant_firms_mentioned": [
+      "jane street"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "left Jane Street building something new",
+    "source_category": "twitter"
+  },
+  {
+    "title": "Jane Street's Reversal on Formal Methods, and What Agentic Coding Changed | LavX News",
+    "url": "https://news.lavx.hu/article/jane-street-s-reversal-on-formal-methods-and-what-agentic-coding-changed",
+    "domain": "news.lavx.hu",
+    "summary": "Summary:\n- Company/startup mentioned: Jane Street (the firm itself is the subject of the article\u2019s reversal). The piece discusses Jane Street\u2019s shift toward formal methods and agentic coding.\n- Who founded it: Jane Street was founded by a group including Rob Johnson and others; the article focuses on Yaron Minsky (a long-time Jane Street leader) rather than a separate startup founder.\n- What quant/trading firm did they come from: Yaron Minsky is associated with Jane Street, a quantitative tradin",
+    "quant_firms_mentioned": [
+      "jane street"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "left Jane Street building something new",
+    "source_category": "twitter"
+  },
+  {
+    "title": "Jane Street's Terminal Comeback: Why Agent Harnesses Are Moving Back to the TUI | Solana Garden News",
+    "url": "https://solana.garden/news/jane-street-tui-agent-renaissance-aide/",
+    "domain": "solana.garden",
+    "summary": "- Company/startup mentioned: AIDE \u2014 Jane Street\u2019s in-house agent harness.\n- Founder: Not explicitly named in the piece; described as Jane Street engineers, with Ian Henry referenced as developer of strace-ui.\n- Origin from quant/trading firm: Jane Street, a quantitative trading firm.\n- What they do: AIDE is Jane Street\u2019s internal \u201cClaude Code-ish\u201d agent harness that enables agent-driven development around OCaml tooling, with terminal UI (TUI) apps, fast feedback, sandboxed execution, and observa",
+    "quant_firms_mentioned": [
+      "jane street"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "left Jane Street building something new",
+    "source_category": "twitter"
+  },
+  {
+    "title": "Jane Street's Move to Build a Data Center and What It Means for the Market | Value The Markets",
+    "url": "https://www.valuethemarkets.com/cryptocurrency/news/jane-streets-move-to-build-a-data-center-and-what-it-means-for-the-market",
+    "domain": "valuethemarkets.com",
+    "summary": "Summary:\n- Company mentioned: Jane Street, a quantitative trading firm.\n- Founding/backstory: Jane Street is the organization implied; the article does not mention a separate founder or startup entity for the data-center effort.\n- Origin of personnel: Jane Street is transitioning from relying on external cloud services to owning a data center; it previously partnered with CoreWeave (a cloud AI platform) for GPUs, indicating Jane Street\u2019s ties to CoreWeave through a $6B engagement and a $1B equit",
+    "quant_firms_mentioned": [
+      "jane street"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "left Jane Street building something new",
+    "source_category": "twitter"
+  },
+  {
+    "title": "\ud83c\udf4b Jane Street\u2019s Data Center Era\n \u2013 Overheard on Wall Street",
+    "url": "https://overheardonwallstreet.com/blogs/news/jane-street-s-data-center-era",
+    "domain": "overheardonwallstreet.com",
+    "summary": "Summary:\n\n- Company/startup mentioned: Jane Street (implied by the title \u201cJane Street\u2019s Data Center Era\u201d)\n- Founder(s): Jane Street was founded by Tim Reynolds, Robert (Sandy) Robertson, and others; note: Jane Street Capital is the firm often associated with the name. The exact founder names may vary by source, but historically Jane Street was founded by a group including Robert Granieri and others in the mid-2000s. (If you need a precise founder list, please specify or provide the source text.)",
+    "quant_firms_mentioned": [
+      "jane street"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "left Jane Street building something new",
+    "source_category": "twitter"
+  },
+  {
+    "title": "\ud83c\udf4b Jane Street\u2019s Data Center Era",
+    "url": "https://www.shortsqueez.co/p/jane-street-s-data-center-era",
+    "domain": "shortsqueez.co",
+    "summary": "Summary:\n\n- Company/startup mentioned: Jane Street (a quantitative trading firm).\n- Founder(s): Jane Street was founded by Robert Granieri, no \u2014 actually Jane Street was founded by Rob Granieri, Marc Hadfield, and others in 2000. (Note: if you need exact founder names, check a dedicated bio; the piece references Jane Street as the firm without naming founders.)\n- Origin/previous firm: Jane Street is a standalone quant trading firm; the article notes it is a high-volume, tech-driven trading opera",
+    "quant_firms_mentioned": [
+      "jane street"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "left Jane Street building something new",
+    "source_category": "twitter"
+  },
+  {
+    "title": "Jane Street launches its first formal methods team, reversing its 25-year stance against formal soft",
+    "url": "https://digg.com/tech/zmkn1wep",
+    "domain": "digg.com",
+    "summary": "Summary:\n\n- Company/startup mentioned: Jane Street.\n- Founder(s): The article discusses Jane Street launching its formal methods team; no individual founder is named in the provided highlights.\n- Origin/previous firm: Jane Street is a well-known quantitative trading firm; the highlights indicate a reversal of its 25-year stance against formal software verification, implying the team is being formed from within Jane Street rather than a spin-out from another firm.\n- What the company does: Jane St",
+    "quant_firms_mentioned": [
+      "jane street"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "left Jane Street building something new",
+    "source_category": "twitter"
+  },
+  {
+    "title": "Former Rippling Cofounder Prasanna Sankar Raises $15 Mn For Vorflux After 0xPPL Shutdown",
+    "url": "https://inc42.com/buzz/former-rippling-cofounder-prasanna-sankar-raises-15-mn-for-vorflux-after-0xppl-shutdown/",
+    "domain": "inc42.com",
+    "summary": "Summary:\n- Company/startup mentioned: Vorflux\n- Founder: Prasanna Sankar (former cofounder of Rippling)\n- Prior quant/trading firm connection: Sankar previously co-founded 0xPPL; the article notes his background in the tech/engineering ecosystem but does not state he came from a specific quant/trading firm. Other notable backers include industry figures (e.g., Parker Conrad, Immad Akhund, Balaji Srinivasan) but no explicit quant/trading firm as Sankar\u2019s prior employer is 0xPPL and Rippling.\n- Wh",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "ex-Two Sigma startup",
+    "source_category": "twitter"
+  },
+  {
+    "title": "2 Years, 1M PnL and Life as a Solo Crypto Quant",
+    "url": "https://www.research.hangukquant.com/p/2-years-1m-pnl-and-life-as-a-solo",
+    "domain": "research.hangukquant.com",
+    "summary": "Summary tailored to your questions:\n\n- Company/startup mentioned: quantpylib project (a code repository and toolkit for quantitative trading)\n- Founder: HangukQuant (referred to as Hanguk)\n- Origin / related firm: Hanguk built quantpylib after hands-on crypto trading and HFT-related work; previously mention of involvement with \u201cThe El Jeffe crew\u201d and exposure to HangukQuant Research. The piece notes past work in high-frequency trading research, tooling, infrastructure, and trading; connects to b",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "quit quant trading to start a company",
+    "source_category": "twitter"
+  },
+  {
+    "title": "Why This Ex-Quant Quit a $10B/Day Job to Build a 24/7 Stock Exchange | QFEX, Annanay Kapila - Whatfi",
+    "url": "https://startup.whatfinger.com/2026/04/21/why-this-ex-quant-quit-a-10b-day-job-to-build-a-24-7-stock-exchange-qfex-annanay-kapila/",
+    "domain": "startup.whatfinger.com",
+    "summary": "Summary:\n\n- Company/startup mentioned: QFEX (QFEX Exchange)\n- Founder: Annanay Kapila\n- Previous quant/trading firm: Kapila ran trading strategies at a top hedge fund (described as managing ~$10B/day) before starting QFEX; the interview notes reference his work in high-frequency/quant trading but do not specify the exact firm name.\n- What the company does: Builds a 24/7 global stock exchange (QFEX), aiming to provide continuous, around-the-clock trading beyond traditional market hours.\n- Hiring ",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "leaving HFT for a startup",
+    "source_category": "twitter"
+  },
+  {
+    "title": "Why I Traded Trading on Wall St for the Terminal (And Why You Should Care)",
+    "url": "https://lifeinthesingularity.com/p/why-i-traded-trading-on-wall-st-for",
+    "domain": "lifeinthesingularity.com",
+    "summary": "- Company/startup mentioned: McDonagh Technologies (also Life in the Singularity as a platform/brand)\n- Founder(s): Matt McDonagh\n- Quant/trading firm background: Co-founded a hedge fund and spent years on Wall Street; previously involved in quantitative trading/trading desk work (exact firm name not specified)\n- What the company does: McDonagh Technologies builds a system focused on accelerating changes in AI/ML, robotics, quantum computing, and related technologies; the blog/brand tracks techn",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "leaving HFT for a startup",
+    "source_category": "twitter"
+  },
+  {
+    "title": "Luc Feron on Leaving a High-Performance Trading Career Earlier Than Expected",
+    "url": "https://marketrealist.com/news/luc-feron-leaving-trading-career-early/",
+    "domain": "marketrealist.com",
+    "summary": "Summary:\n\n- Company/startup mentioned: An AI-focused hedge fund co-founded by Luc Feron and Kelvin Leung.\n- Founders: Luc Feron (former Quant Trader) and Kelvin Leung (former Optiver quantitative researcher).\n- Quant/trading firm Feron came from: Optiver (European single stock options desk; worked part-time during undergrad; later full-time for ~3+ years).\n- What the company does: The startup is an AI-focused hedge fund that combines AI expertise with quantitative trading experience to apply AI ",
+    "quant_firms_mentioned": [
+      "optiver"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "leaving HFT for a startup",
+    "source_category": "twitter"
+  },
+  {
+    "title": "I traded San Francisco\u2019s startup scene for a quieter life in Buenos Aires. It\u2019s helped me build a fa",
+    "url": "https://dnyuz.com/2026/07/12/i-traded-san-franciscos-startup-scene-for-a-quieter-life-in-buenos-aires-its-helped-me-build-a-family/",
+    "domain": "dnyuz.com",
+    "summary": "- Startup/company mentioned: Sunflower\n- Founder: Koby Conrad\n- Previous employer (quant/trading firm): Rupa Health (note: not a quant firm; it\u2019s a health-tech startup; the piece notes his past role at Rupa Health)\n- What the company does: Sunflower is an AI sobriety companion (an AI-powered tool to aid sobriety)\n- Hiring status: The excerpt indicates plans for expansion (go-to-market team in Buenos Aires; about to have a baby and move to a new office), but does not specify current open job post",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "traded Wall Street for startup life",
+    "source_category": "twitter"
+  },
+  {
+    "title": "How an ex Goldman banker and PE associate broke into startup ops",
+    "url": "https://nonlinearnews.com/p/how-an-ex-goldman-banker-and-pe-associate",
+    "domain": "nonlinearnews.com",
+    "summary": "Summary:\n\n- Company/startup mentioned: An unnamed London-based startup where Andrew now works in revenue operations, defining the ideal customer profile, and building outbound strategy. The company is at a growth inflection point and is funded by revenue and angel investors (not VC-backed).\n- Founder(s): The article highlights the founder(s) as industry-experienced operators rather than MBA-turned-founders; it emphasizes leadership with deep domain experience. The exact founder names are not spe",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "traded Wall Street for startup life",
+    "source_category": "twitter"
+  },
+  {
+    "title": "I quit investment banking and now run a startup. I work just as much, but the hours feel totally dif",
+    "url": "https://africa.businessinsider.com/news/i-quit-investment-banking-and-now-run-a-startup-i-work-just-as-much-but-the-hours/yt5tmsf",
+    "domain": "africa.businessinsider.com",
+    "summary": "Summary:\n- Startup and founder: Yorby AI, co-founded by Andrew Meng (29).\n- Previous firm: Andrew Meng previously worked in investment banking at Wells Fargo (not a trading quant firm).\n- What the company does: Yorby AI is an AI content strategist aimed at automating social media marketing.\n- Hiring status: The article notes early-stage progress (raised $125,000 and joined a startup accelerator) but does not specify current open positions or hiring status.",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "traded Wall Street for startup life",
+    "source_category": "twitter"
+  },
+  {
+    "title": "Meet former Google engineer Aashna Doshi who quit her high-paying job to start a podcast and a start",
+    "url": "https://economictimes.indiatimes.com/news/new-updates/meet-former-google-engineer-aashna-doshi-who-quit-her-high-paying-job-to-start-a-podcast-and-a-startup/articleshow/131981614.cms",
+    "domain": "economictimes.indiatimes.com",
+    "summary": "Summary:\n- Startup and founder: Bounty, an outcome-based AI marketplace, founded by Aashna Doshi (former Google software engineer).\n- Founding background: Doshi left Google in mid-2025 to focus on Bounty after launching and growing a podcast; prior employer was Google.\n- What the company does: Bounty enables businesses to outsource tasks (e.g., lead generation, customer outreach, recruitment sourcing) with payments tied to successful results rather than just effort.\n- Hiring status: The article ",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "traded Wall Street for startup life",
+    "source_category": "twitter"
+  },
+  {
+    "title": "How GoDark targets $100m in daily trading through its new crypto dark pool - BitRss - Crypto World N",
+    "url": "https://bitrss.com/how-godark-targets-100m-in-daily-trading-through-its-new-crypto-dark-pool-204325",
+    "domain": "bitrss.com",
+    "summary": "- Company/startup: GoDark, a decentralised exchange (DEX) for onchain perpetuals.\n- Founder: Denis Dariotis (22-year-old at the time).\n- Origin/affiliation: Dariotis is founder of GoQuant, an institutional digital asset trading firm founded in 2022; GoDark was developed in collaboration with Copper and GSR, which backed GoQuant\u2019s $4 million seed round in May 2025.\n- What they do: GoDark targets private trading for crypto traders, offering a DEX for onchain perpetuals. Initial focus on retail tra",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "left trading firm to build",
+    "source_category": "twitter"
+  },
+  {
+    "title": "Zekkar leaves Enigio to launch EGM Foundry | Global Trade Review (GTR)",
+    "url": "https://www.gtreview.com/news/on-the-move/zekkar-leaves-enigio-to-launch-egm-foundry/",
+    "domain": "gtreview.com",
+    "summary": "Summary:\n- Company/startup mentioned: EGM Foundry (a physical trade, finance and digital asset infrastructure orchestration company). It aims to turn physical trade into tokenisation-ready programmes for stablecoin issuers, real-world asset platforms, financiers and trade operators.\n- Founder(s) and origin: Zekkar co-founded EGM Foundry with Spyridon Kogkas; Patrik Zekkar serves as partner and board/CXO roles. Zekkar previously spent over four years as CEO of Enigio.\n- Former firm they came from",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "left trading firm to build",
+    "source_category": "twitter"
+  },
+  {
+    "title": "Dan Ives Leaves Wedbush to Launch Merchant Bank",
+    "url": "https://www.briefs.co/news/veteran-analyst-dan-ives-leaves-wedbush-to-launch-new-mercha/",
+    "domain": "briefs.co",
+    "summary": "Summary:\n\n- Company/startup mentioned: Yorkville Ives & Co. (a new merchant bank)\n- Founder: Dan Ives (co-founder and partner; working with Yorkville Securities to form Yorkville Ives & Co.)\n- Quant/trading firm they came from: Dan Ives came from Wedbush (traditional sell-side analyst) and previously covered tech stocks; he now partners with Yorkville Securities to form the merchant bank\n- What the company does: A merchant bank built for the \"fourth industrial revolution\" offering research, bank",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "left trading firm to build",
+    "source_category": "twitter"
+  },
+  {
+    "title": "Ex-FTX Europe exec launches UpsideOnly to let retail traders share in AI-generated profits",
+    "url": "https://cryptobriefing.com/ex-ftx-head-launches-upsideonly-ai-generated-trading-profits/",
+    "domain": "cryptobriefing.com",
+    "summary": "Summary:\n\n- Company/startup: UpsideOnly, a trading/prediction platform launched by Perpetuals.com.\n- Founder: Patrick Gruhn, formerly an executive at FTX Europe.\n- Previous firm (origin): Gruhn\u2019s background ties UpsideOnly to his FTX Europe experience; UpsideOnly itself is run under Perpetuals.com.\n- What the company does: An AI-powered platform that lets retail users submit market-direction predictions across equities, crypto, commodities, and forex without risking their own capital. The compan",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "left trading firm to build",
+    "source_category": "twitter"
+  },
+  {
+    "title": "Former Millennium-Backed Traders Start AI Commodities Hedge Fund",
+    "url": "https://www.ai-street.co/p/former-millennium-backed-traders",
+    "domain": "ai-street.co",
+    "summary": "- Company/startup: Moreton Capital Partners\n- Founders: Les Finemore and Alistair Fullerton\n- Previous firm: They came from Farrer, a commodities hedge fund backed by Millennium Management (launched 2024; redeemed after a Q2 2025 drawdown)\n- What they do: A systematic, AI-driven commodities hedge fund manager aiming to trade a broad set of markets (metals, energy, agricultural and soft commodities, including China via swaps). They use extensive fundamental data, alternative datasets, NLP/LLMs, a",
+    "quant_firms_mentioned": [
+      "millennium"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "left trading firm to build",
+    "source_category": "twitter"
+  },
+  {
+    "title": "Hiring: Founding Bayesian / ML Engineer \u2014 MMM platform (remote EU, equity + cash) - Jobs - PyMC Disc",
+    "url": "https://discourse.pymc.io/t/hiring-founding-bayesian-ml-engineer-mmm-platform-remote-eu-equity-cash/17700",
+    "domain": "discourse.pymc.io",
+    "summary": "Summary:\n\n- Company/startup: Calybra (pre-seed European startup)\n- Founders/lead: Calybra is led by a serial founder/investor (founder behind Calybra), actively building the team (founding role described). The post presents Calybra as the company.\n- Quant firm / trading background: The post does not specify a prior quant trading firm or a specific named background; it emphasizes the founder as a serial founder/investor rather than a named former quant/trading firm. It mentions interest in candid",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "hiring ex-quant engineers at my startup",
+    "source_category": "twitter"
+  },
+  {
+    "title": "The Best Math Minds Are Leaving Wall Street - And Neel Somani Thinks He Knows Where They're Going",
+    "url": "https://www.noobpreneur.com/2026/04/22/the-best-math-minds-are-leaving-wall-street-and-neel-somani-thinks-he-knows-where-theyre-going/",
+    "domain": "noobpreneur.com",
+    "summary": "Summary:\n\n- Company/startup mentioned: Eclipse\n  - Founded by: Neel Somani (former Citadel quant researcher; founder of Eclipse)\n  - Previous firm: Citadel (quantitative research role)\n  - What Eclipse does: blockchain infrastructure (raised $65 million)\n  - Hiring status: Not specified in the extract\n\n- Industry trend context: Other AI/tech firms courting top quants and researchers (e.g., OpenAI, Anthropic) with shifting compensation and incentives to attract talent from finance.\n\n- Additional ",
+    "quant_firms_mentioned": [
+      "citadel",
+      "jane street",
+      "two sigma"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "quant developers leaving for startups trend",
+    "source_category": "press"
+  },
+  {
+    "title": "The Quant Migration: How Luc Feron and Finance's Sharpest Minds Are Betting Big on AI | The AI Journ",
+    "url": "https://aijourn.com/the-quant-migration-how-luc-feron-and-finances-sharpest-minds-are-betting-big-on-ai/",
+    "domain": "aijourn.com",
+    "summary": "Summary:\n\n- Company/startup mentioned: An AI-focused hedge fund co-founded by Luc Feron and Kelvin Leung in San Francisco.\n- Founders: Luc Feron and Kelvin Leung.\n- Quant/trading firm they came from: Luc Feron previously traded European single stock options at Optiver; Kelvin Leung is described as a former quantitative researcher from Optiver.\n- What the company does: The hedge fund is AI-focused, pursuing investments with a emphasis on AI/quantitative methodologies, including reinforcement lear",
+    "quant_firms_mentioned": [
+      "optiver"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "quant developers leaving for startups trend",
+    "source_category": "press"
+  },
+  {
+    "title": "Two Top Quants Exit Jump Trading After Record Quarter - Startup Fortune",
+    "url": "https://startupfortune.com/two-top-quants-exit-jump-trading-after-record-quarter/",
+    "domain": "startupfortune.com",
+    "summary": "Summary:\n\n- Company/startup mentioned: Jump Trading (Jump Core Strategies unit). Founding context: Jump Trading is co-founded by Paul Gurinas (mentioned as cofounder in the article). The two departing researchers are Yiming Zhang and Darko Kirovski, longtime leaders in Jump\u2019s Jump Core Strategies unit.\n- Founders/origin: Paul Gurinas is identified as a cofounder of Jump Trading.\n- Quant/trading firms involved: Jump Trading is the firm where the researchers worked; the article notes competitive a",
+    "quant_firms_mentioned": [
+      "citadel",
+      "jane street",
+      "jump trading"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "quant developers leaving for startups trend",
+    "source_category": "press"
+  },
+  {
+    "title": "After Working in Quantitative Finance and AI Research, Neel Somani Considers AI Labs the Better Bet",
+    "url": "https://www.analyticsinsight.net/finance/after-working-in-quantitative-finance-and-ai-research-neel-somani-considers-ai-labs-the-better-bet",
+    "domain": "analyticsinsight.net",
+    "summary": "Summary:\n\n- Company/startup mentioned: Eclipse\n- Founder: Neel Somani\n- Previous quant/trading firm: Citadel (Somani worked as a quantitative researcher there)\n- What the company does: Eclipse is a blockchain infrastructure company (raised $65 million in funding)\n- Hiring status: The article does not specify current hiring; it notes Somani\u2019s shift back to AI research and Eclipse\u2019s funding history rather than explicit open roles.",
+    "quant_firms_mentioned": [
+      "citadel"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "quant developers leaving for startups trend",
+    "source_category": "press"
+  },
+  {
+    "title": "4 MBB Consultants Quit to Be AI Founders and Had to Unlearn Consulting - Business Insider",
+    "url": "https://www.businessinsider.com/mbb-consultants-quit-ai-founders-startups-unlearn-consulting-2026-4",
+    "domain": "businessinsider.com",
+    "summary": "Summary:\n- Four former MBB consultants (Julius Bruch, Kevin Wu, Daphne Tay/Bluente, Nathan Wangliao) left Bain/McKinsey/BCG to found AI startups. The article highlights their shifts from consulting to startup founders amid an AI boom.\n- The piece discusses each founder\u2019s background and what they learned or unlearned from consulting, including perfetionism, overanalysis, and the importance of taking initiative.\n- It notes broader industry trends: a rise in exits from traditional consulting into A",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "quant developers leaving for startups trend",
+    "source_category": "press"
+  },
+  {
+    "title": "Citi's Top Quant Just Defected to Millennium \u2014 Trillionaire Daily",
+    "url": "https://www.trillionairedaily.com/markets/2026/04/citi-quant-defects-millennium",
+    "domain": "trillionairedaily.com",
+    "summary": "Summary:\n\n- Company/startup mentioned: Millennium (Millennium Management), a multi-strategy hedge fund.\n- Founder(s): Millennium is a long-established hedge fund founded by Izzy Englander (Eric M. \u201cIzzy\u201d Englander). \n- Where the person came from: Citi (Citigroup) \u2013 Citi\u2019s top quant defected to Millennium.\n- What the company does: Millennium is a multi-strategy hedge fund focused on quantitative and systematic trading across multiple markets; it emphasizes sophisticated alpha generation and robus",
+    "quant_firms_mentioned": [
+      "citadel",
+      "point72",
+      "millennium"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "quant developers leaving for startups trend",
+    "source_category": "press"
+  },
+  {
+    "title": "AI Revolution: Top Tech Companies Face Brain Drain as Researchers Launch Startups (2026)",
+    "url": "https://lootdropx.com/article/ai-revolution-top-tech-companies-face-brain-drain-as-researchers-launch-startups",
+    "domain": "lootdropx.com",
+    "summary": "Summary:\n\n- Ineffable Intelligence\n  - Founder: David Silver (former Google DeepMind researcher)\n  - Background: Ex-DeepMind, associated with Google/AI research ecosystem\n  - What it does: AI startup focused on advanced AI capabilities (seed round reportedly $1.1 billion)\n  - Hiring status: Not specified in the excerpt\n\n- Recursive Superintelligence\n  - Founder: Tim Rockt\u00e4schel (DeepMind alum)\n  - Background: Ex-DeepMind\n  - What it does: AI startup aiming at ambitious AI systems (rumored seed r",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "quant developers leaving for startups trend",
+    "source_category": "press"
+  },
+  {
+    "title": "EquiLibre, built by DeepMind's poker AI trio, hits $500M valuation \u2014 AI Chat Daily",
+    "url": "https://www.aichatdaily.com/ai-business/equilibre-built-deepmind-s-poker-ai-trio-hits",
+    "domain": "aichatdaily.com",
+    "summary": "- Company/startup mentioned: EquiLibre Technologies.\n- Founders: Martin Schmid, Rudolf Kadlec (CTO), and Matej Moravcik.\n- Previous affiliation: The founders built DeepStack at DeepMind (Edmonton), the first AI to beat pros at no-limit Texas hold\u2019em.\n- Quant/trading affiliation: EquiLibre partners with Tower Research Capital to trade billions daily across the S&P 500 and Nasdaq.\n- What they do: Apply reinforcement learning (RL) to quantitative trading; operate as a research-first lab building RL",
+    "quant_firms_mentioned": [
+      "tower research"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "startup raised funding team from quantitative trading",
+    "source_category": "press"
+  },
+  {
+    "title": "Ex-DeepMind Poker AI Team\u2019s Quant Firm EquiLibre Raises Series A at $500M Valuation \u2014 Silicon Report",
+    "url": "https://www.siliconreport.com/ex-deepmind-poker-ai-team-s-quant-firm-equilibre-raises-series-a-at-500m-valuation-af9f75e6",
+    "domain": "siliconreport.com",
+    "summary": "EquiLibre, a Prague-based quantitative trading startup, was founded by three former Google DeepMind researchers who previously created DeepStack, the AI that beat professionals in no-limit Texas hold\u2019em poker. The founders and team come from DeepMind; they formed EquiLibre to apply reinforcement learning techniques to financial markets. The company has raised a Series A at a $500 million valuation (round details not disclosed). They partner with Tower Research Capital to trade billions daily acr",
+    "quant_firms_mentioned": [
+      "tower research"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "startup raised funding team from quantitative trading",
+    "source_category": "press"
+  },
+  {
+    "title": "Ex-DeepMind researchers land record Creandum funding to scale AI agents for Nasdaq - Tech.eu",
+    "url": "https://tech.eu/2026/07/01/ex-deepmind-researchers-land-record-creandum-funding-to-scale-ai-agents-for-nasdaq/",
+    "domain": "tech.eu",
+    "summary": "- Company/startup: EquiLibre Technologies\n- Founders: Three ex-Google DeepMind researchers (the team behind EquiLibre; previously known for creating AI that beat humans at poker)\n- Origin from quant/trading background: Founders previously worked on AI projects at DeepMind; the company previously leveraged tech in crypto before moving to traditional financial markets. They partnered with a quant firm for trading, enabling live deployment of their agents on financial markets.\n- What the company do",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "startup raised funding team from quantitative trading",
+    "source_category": "press"
+  },
+  {
+    "title": "The DeepMind trio who built a poker AI are now making money for quant hedge funds | TechCrunch",
+    "url": "https://techcrunch.com/2026/06/30/the-deepmind-trio-who-built-a-poker-ai-are-now-making-money-for-quant-hedge-funds/",
+    "domain": "techcrunch.com",
+    "summary": "- Company/startup: EquiLibre Technologies ( Prague-based AI startup).\n- Founders: Three former DeepMind researchers \u2014 CEO Martin Schmid, CTO Rudolf Kadlec, and CSO Matej Moravcik.\n- Previous affiliation / where they came from: They built DeepStack at DeepMind and earlier worked with Google/AI research in Edmonton; the trio are veterans of DeepMind and the broader Google/AI ecosystem.\n- Quant/trading firm they are associated with: Partnering with Tower Research Capital for trading; their algorith",
+    "quant_firms_mentioned": [
+      "tower research"
+    ],
+    "has_quant_connection": true,
+    "is_reference": true,
+    "source_query": "startup raised funding team from quantitative trading",
+    "source_category": "press"
+  },
+  {
+    "title": "Prague's EquiLibre raises Series A at $500M valuation to scale AI trading agents \u2014 TFN",
+    "url": "https://techfundingnews.com/equilibre-series-a-500m-ai-trading-agents-creandum/",
+    "domain": "techfundingnews.com",
+    "summary": "- Company/startup: EquiLibre Technologies (EquiLibre)\n- Founders: Martin Schmid, Rudolf Kadlec, and Matej Moravcik\n- Origin firm: Former DeepMind researchers; previously built the AI for DeepStack that beat professional poker players\n- What they do: Build AI trading agents using reinforcement learning to trade US stock markets (S&P 500 and Nasdaq). Agents train on historical/live data and trade autonomously; claim to trade billions of dollars daily with partners (e.g., Tower Research Capital).\n-",
+    "quant_firms_mentioned": [
+      "tower research"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "startup raised funding team from quantitative trading",
+    "source_category": "press"
+  },
+  {
+    "title": "EquiLibre secures Series A at \u20ac438 million valutation to scale AI trading agents handling billions d",
+    "url": "https://www.eu-startups.com/2026/07/equilibre-secures-series-a-at-e438-million-valutation-to-scale-ai-trading-agents-handling-billions-daily/",
+    "domain": "eu-startups.com",
+    "summary": "Summary:\n- Company/startup: EquiLibre Technologies (Prague-based)\n- Founders/lead: Martin Schmid (co-founder; previously associated with the DeepMind/AI research lineage)\n- Origin team: Founders and team drawn from DeepMind, with researchers/engineers from Google, Jane Street, G-Research, and Optiver\n- What they do: Frontier AI trading research lab using reinforcement learning to build AI trading agents; deployed RL agents live in traditional financial markets; aims to scale AI trading that hand",
+    "quant_firms_mentioned": [
+      "jane street",
+      "optiver"
+    ],
+    "has_quant_connection": true,
+    "is_reference": false,
+    "source_query": "startup raised funding team from quantitative trading",
+    "source_category": "press"
+  },
+  {
+    "title": "Financial risk management platform Pillar raises $20M seed in round led by a16z | TechCrunch",
+    "url": "https://techcrunch.com/2026/04/14/financial-risk-management-platform-pillar-raises-20m-seed-in-round-led-by-a16z/",
+    "domain": "techcrunch.com",
+    "summary": "Summary answer tailored to your questions:\n\n- Company/startup mentioned: Pillar (official name Pillar Financial or Pillar AI for risk management; referred to as Pillar in the article)\n- Founders: Harsha Ramesh (co-founder and CEO) and Chinmay Deshpande (CTO)\n- Quant/trading firm affiliation prior to Pillar: The article does not specify a prior employment at a quant or trading firm for the founders.\n- What the company does: Pillar automates hedging and risk management for commodity-driven busines",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": true,
+    "source_query": "ex-quant engineer startup raised seed Series A",
+    "source_category": "press"
+  },
+  {
+    "title": "Startuply.vc: P-1 AI's $23 Million Seed Round Funds an AI Engineer for Data Center Cooling",
+    "url": "https://startuply.vc/article/p-1-ai-s-23-million-seed-round-funds-an-ai-engineer-for-data-center-cooling-5xt4ng",
+    "domain": "startuply.vc",
+    "summary": "Summary:\n\n- Startup: P-1 AI\n- Founders and background:\n  - Paul Eremenko: former CTO of Airbus; former CEO of Acubed (Airbus\u2019 innovation center); former Director of Project Ara at Google\n  - Silvio Savarese: Executive VP/Chief Scientist at Salesforce Research; Adjunct Faculty at Stanford\n  - Aleksa Gordi\u0107: former Research Engineer at Google DeepMind and Microsoft\n  - Adam Nagel: former Director of Engineering for Advanced Digital Design and Manufacturing at Acubed, Airbus\n  - Sandeep Neema: Dire",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "ex-quant engineer startup raised seed Series A",
+    "source_category": "press"
+  },
+  {
+    "title": "Former JP Morgan and Dresdner Kleinwort Traders Launch Crypto Prop Firm After Paying Out USD2.5 Bill",
+    "url": "https://blocktelegraph.io/former-jp-morgan-and-dresdner-kleinwort-traders-launch-crypto-prop-firm-after-paying-out-usd2-5-billion-in-fintech/",
+    "domain": "blocktelegraph.io",
+    "summary": "Summary:\n\n- Company/startup mentioned: Velotrade Re Limited (Hong Kong) and its related Velotrade Management Limited (existing fintech trade finance platform).\n- Founders: Former institutional derivatives traders from JP Morgan, Dresdner Kleinwort, and Bank of America; specifically, a founder who ran a proprietary high-frequency trading firm and another who rose to Co-Head of Equity Derivatives at Bank of America.\n- Previous firms they came from: JP Morgan, Dresdner Kleinwort, and Bank of Americ",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "startup accelerator company founded by trading firm alumni",
+    "source_category": "press"
+  },
+  {
+    "title": "Former JP Morgan Traders Launch Hong Kong Crypto Firm | The Currency analytics",
+    "url": "https://thecurrencyanalytics.com/altcoins/former-jp-morgan-traders-launch-hong-kong-crypto-firm-247215",
+    "domain": "thecurrencyanalytics.com",
+    "summary": "Summary:\n- Company/startup: Velotrade Re Limited, a Hong Kong-based crypto proprietary trading firm.\n- Founders: Gianluca Pizzituti and Vittorio De Angelis.\n- Previous firms (founders\u2019 background): Both are former derivatives traders at major banks\u2014Pizzituti with Dresdner Kleinwort and later Colosseum Financials; De Angelis with JP Morgan and Dresdner Kleinwort, later Managing Director/Co-Head of Derivatives Trading at Bank of America in London.\n- What they do: Velotrade Re trades cryptocurrency",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "startup accelerator company founded by trading firm alumni",
+    "source_category": "press"
+  },
+  {
+    "title": "Former JP Morgan and Dresdner Kleinwort Traders Launch Crypto Prop Firm After Paying Out USD2.5 Bill",
+    "url": "https://www.prnewswire.com/apac/news-releases/former-jp-morgan-and-dresdner-kleinwort-traders-launch-crypto-prop-firm-after-paying-out-usd2-5-billion-in-fintech-302713367.html",
+    "domain": "prnewswire.com",
+    "summary": "- Company/startup mentioned: Velotrade Re Limited (Hong Kong), operating a crypto funded trading platform.\n- Founders/lead team: Former institutional traders from JP Morgan, Dresdner Kleinwort, and Bank of America; notably the Velotrade founding team (also previously built Velotrade Management Limited).\n- Prior firms they came from (quant/trading background): JP Morgan, Dresdner Kleinwort, Bank of America; one founder previously ran a proprietary high-frequency trading firm in FX and equity indi",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "startup accelerator company founded by trading firm alumni",
+    "source_category": "press"
+  },
+  {
+    "title": "Wall Street Veteran Peter Larsen Unveils \u2018Quantum Scalp\u2019 to Bridge Institutional-Retail Divide \u2013 Dig",
+    "url": "https://digestpulse.com/wall-street-veteran-peter-larsen-unveils-quantum-scalp-to-bridge-institutional-retail-divide/",
+    "domain": "digestpulse.com",
+    "summary": "Summary:\n- Company/startup mentioned: Quantum Scalp\n- Founder: Peter Larsen (Wall Street veteran)\n- Previous firm(s) he came from: Bear Stearns (began 1993) and Lehman Brothers (consultant in Quantitative Proprietary Trading; worked on the PLAT project)\n- What the company does: A fintech platform aiming to democratize access to institutional-grade algorithmic trading for retail investors. It uses a three-layer system (Signal Layer, Optimization Layer with quantum-inspired algorithms, Execution L",
+    "quant_firms_mentioned": [],
+    "has_quant_connection": false,
+    "is_reference": false,
+    "source_query": "quantitative finance to tech startup pipeline",
+    "source_category": "press"
+  }
+]
